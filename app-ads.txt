@@ -1837,6 +1837,7 @@ bidmachine.io, 1371, RESELLER
 playdigo.com, 2041, RESELLER, 92011346d63d3c30
 adelement.com, 20056, RESELLER
 yandex.com, 333506703, DIRECT
+yandex.com, 102566635, DIRECT
 appnexus.com, 15426, RESELLER, f5ab79cb980f11d1
 openx.com, 539472296, RESELLER, 6a698e2ec38604c6
 improvedigital.com, 2528, RESELLER
