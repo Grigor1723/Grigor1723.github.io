@@ -1956,6 +1956,7 @@ thunder-monetize.com, 3905806597, RESELLER
 openx.com, 540031703, RESELLER, 6a698e2ec38604c6
 yellowhead.com, 67b9c0a1d2e345, RESELLER
 yango-ads.com, 333506703, DIRECT
+yango-ads.com, 102566635, DIRECT
 appnexus.com, 12964, RESELLER, f5ab79cb980f11d1
 criteo.com, B-067384, RESELLER, 9fac4a4a87c2a44f
 xandr.com, 12745, RESELLER, f5ab79cb980f11d1
